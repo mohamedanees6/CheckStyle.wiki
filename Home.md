@@ -1,0 +1,14 @@
+Welcome to the CheckStyle wiki!
+
+
+How to run?
+
+1. git clone this repository,
+ 
+`git clone git@github.com:mohamedanees6/CheckStyle.git`
+
+2. Import any other IDE as Maven project and run FormatMyClass.java as a Java Application after resolving Maven dependencies.
+
+Feel free to fork, or raise a PR if you feel so!
+
+Made with <3 from ಕರ್ನಾಟಕ.
