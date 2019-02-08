@@ -7,8 +7,8 @@ How to run?
  
 `git clone git@github.com:mohamedanees6/CheckStyle.git`
 
-2. Import any other IDE as Maven project and run FormatMyClass.java as a Java Application after resolving Maven dependencies.
+2. Import in any other IDE as Maven project and run FormatMyClass.java as a Java Application after resolving Maven dependencies.
 
-Feel free to fork, or raise a PR if you feel so!
+Feel free to fork, or raise a PR if you feel something can be improved!
 
 Made with <3 from ಕರ್ನಾಟಕ.
