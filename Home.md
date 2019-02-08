@@ -13,4 +13,5 @@ Feel free to fork, or raise a PR if you feel something can be improved!
 
 ***
 
-Made with <3 from ಕರ್ನಾಟಕ.
+ಪ್ರೀತಿ ಭರಿತ, ಕರ್ನಾಟಕದಿಂದ!  <3 <3
+
