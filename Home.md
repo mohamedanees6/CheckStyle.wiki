@@ -15,5 +15,5 @@ Feel free to fork, or raise a PR if you feel something can be improved!
 
 ***
 
-ಪ್ರೀತಿ ಭರಿತ, ಕರ್ನಾಟಕದಿಂದ!  💙💙
+தமிழனின் படைப்பு, ಕರ್ನಾಟಕದಿಂದ!  💙💙
 
